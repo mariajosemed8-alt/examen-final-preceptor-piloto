@@ -1,4 +1,4 @@
-# Datos del estudiante
+# Datos del estudiante majito
 
 - **Apellido y nombre:**
 - **Carrera:** Tecnicatura Superior en Preceptoría
